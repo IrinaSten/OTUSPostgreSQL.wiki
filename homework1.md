@@ -75,10 +75,12 @@
 
 **Отключить Автовакуум на таблице и опять 5 раз обновить все строки.**
 
+Я обновила 2 раза 
+
+![image](https://github.com/user-attachments/assets/117b8072-7ff7-4453-9f37-f418567585bf)
 
 
-
-
+![image](https://github.com/user-attachments/assets/b18ccb08-9f42-4563-b00f-26134166ea9a)
 
 
 
