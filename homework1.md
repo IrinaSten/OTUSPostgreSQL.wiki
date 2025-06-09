@@ -70,6 +70,10 @@
 **приходил автовакуум**.
 
 
+![image](https://github.com/user-attachments/assets/180f9375-6ffe-4265-8d99-044b38d5ffb2)
+
+
+
 
 
 
