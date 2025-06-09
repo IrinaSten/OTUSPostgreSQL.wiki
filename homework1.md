@@ -36,6 +36,10 @@
 **сравнить результаты.**
 
 
+![image](https://github.com/user-attachments/assets/1f26ca88-bc74-4a4e-a448-341dace72358)
+
+
+
 
 
 
