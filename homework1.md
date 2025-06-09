@@ -56,6 +56,10 @@
 **Посмотреть размер файла с таблицей.**
 
 
+![image](https://github.com/user-attachments/assets/ebbb7992-df17-45ef-a528-093d4991867a)
+
+
+
 
 
 
