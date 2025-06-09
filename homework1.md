@@ -40,7 +40,7 @@
 
 
 
-Увеличилось latency_stddev, уменьшилось tps
+Увеличилось latency_stddev, initial connection time, уменьшилось tps
 
 
 
