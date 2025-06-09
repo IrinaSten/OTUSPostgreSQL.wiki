@@ -1,8 +1,8 @@
-1 Выполнить pgbench -c8 -P 6 -T 60 -U postgres postgres.
+**1 Выполнить pgbench -c8 -P 6 -T 60 -U postgres postgres.**
 
 ![image](https://github.com/user-attachments/assets/3f935b84-e4a3-42b8-b9e0-262c6e2fc198)
 
-2. Настроить параметры vacuum/autovacuum.
+**2. Настроить параметры vacuum/autovacuum.**
 
 До настройки 
 
@@ -30,6 +30,10 @@
 
 
 ![image](https://github.com/user-attachments/assets/60d84142-ec46-4928-b5ca-db32a636d408)
+
+
+**3 Заново протестировать: pgbench -c8 -P 6 -T 60 -U postgres postgres и**
+**сравнить результаты.**
 
 
 
