@@ -75,12 +75,16 @@
 
 **Отключить Автовакуум на таблице и опять 5 раз обновить все строки.**
 
-Я обновила 2 раза 
+Я с трудом обновила 2 раза, скорость работы уменьшилось в несколько раз 
 
 ![image](https://github.com/user-attachments/assets/117b8072-7ff7-4453-9f37-f418567585bf)
 
 
 ![image](https://github.com/user-attachments/assets/b18ccb08-9f42-4563-b00f-26134166ea9a)
+
+![image](https://github.com/user-attachments/assets/3856b186-34fd-4d85-826f-b4c64b4a1c37)
+
+
 
 
 
