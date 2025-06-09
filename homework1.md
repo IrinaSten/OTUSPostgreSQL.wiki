@@ -43,6 +43,13 @@
 Увеличилось latency_stddev, initial connection time, уменьшилось tps
 
 
+Создать таблицу с текстовым полем и заполнить случайными или сгенерированными данным в размере 1млн строк.
+
+![image](https://github.com/user-attachments/assets/191b7557-47d4-4c66-bee8-51add4ca5151)
+
+
+
+![image](https://github.com/user-attachments/assets/d90acbd6-3b4f-4104-8a5f-93581d7cef65)
 
 
 
