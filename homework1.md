@@ -29,15 +29,8 @@
 Смотрим, что применилось
 
 
-![image](https://github.com/user-attachments/assets/425998f1-a8a3-4ade-9071-cedf03b86133)
+![image](https://github.com/user-attachments/assets/60d84142-ec46-4928-b5ca-db32a636d408)
 
-
-PostgreSQL не позволяет увеличить количество воркеров до 10, так как на машине количество ядер всего 2
-
-
-![image](https://github.com/user-attachments/assets/9a116c1d-15e8-4ad9-b5ea-957ec5a4610d)
-
-Снизим количество воркеров и опять перезагрузим кластер
 
 
 
